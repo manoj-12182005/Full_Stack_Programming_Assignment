@@ -1,0 +1,26 @@
+<div class="search-container">
+  <h2>Attendance Portal</h2>
+  
+  <form (submit)="onSearch()">
+    
+    <div class="input-group">
+      <label>Name of the Student</label>
+      <!-- Placeholder removed -->
+      <input type="text" [(ngModel)]="searchData.name" name="name" required>
+    </div>
+
+    <div class="input-group">
+      <label>Roll Number</label>
+      <!-- Placeholder removed -->
+      <input type="text" [(ngModel)]="searchData.rollNo" name="rollNo" required>
+    </div>
+
+    <div class="input-group">
+      <label>Section</label>
+      <!-- Placeholder removed -->
+      <input type="text" [(ngModel)]="searchData.section" name="section">
+    </div>
+
+    <button type="submit" class="view-btn">View Attendance</button>
+  </form>
+</div>

@@ -1,0 +1,81 @@
+/* Container adjusted for the new theme */
+.search-container {
+  max-width: 450px;
+  margin: 100px auto;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  border-top: 5px solid #1e293b; /* Matches the table header slate color */
+}
+
+h2 {
+  text-align: center;
+  color: #1e293b;
+  font-size: 1.75rem;
+  margin-bottom: 30px;
+  letter-spacing: -0.025em;
+  font-weight: 700;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #475569; /* Muted slate */
+  font-size: 0.9rem;
+}
+
+input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 1rem;
+  background-color: #f8fafc;
+  transition: all 0.2s ease;
+  color: #1e293b;
+}
+
+input:focus {
+  outline: none;
+  border-color: #6366f1; /* Modern Indigo focus */
+  background-color: #fff;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+}
+
+/* Button matches the Slate theme */
+.view-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #1e293b;
+  color: #f8fafc;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: transform 0.1s active, background-color 0.2s;
+}
+
+.view-btn:hover {
+  background-color: #334155;
+  transform: translateY(-1px);
+}
+
+.view-btn:active {
+  transform: translateY(0);
+}
+
+/* Placeholder styling */
+input::placeholder {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
